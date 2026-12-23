@@ -14,7 +14,7 @@ require (
 
 require (
 	github.com/pierrre/compare v1.6.3 // indirect
-	github.com/pierrre/go-libs v0.41.6 // indirect
+	github.com/pierrre/go-libs v0.41.7 // indirect
 	github.com/pierrre/lrucache v0.0.0-20230607151708-a8a5d90ecbc4 // indirect
 	github.com/pierrre/pretty v0.27.0 // indirect
 )
