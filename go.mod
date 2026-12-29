@@ -4,7 +4,7 @@ go 1.27.0
 
 require (
 	github.com/disintegration/gift v1.2.1
-	github.com/lucasb-eyer/go-colorful v1.4.1
+	github.com/lucasb-eyer/go-colorful v1.5.0
 	github.com/pierrre/assert v0.16.0
 	github.com/pierrre/errors v0.19.1
 	github.com/pierrre/githubhook v1.0.5
